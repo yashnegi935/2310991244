@@ -1,0 +1,102 @@
+body {
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+  background-color: #f4f7f6;
+  margin: 0;
+  padding: 0;
+  color: #333;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+header {
+  margin-bottom: 20px;
+  padding-bottom: 10px;
+  border-bottom: 2px solid #e0e0e0;
+}
+
+h1, h2 {
+  color: #2c3e50;
+  margin-top: 0;
+}
+
+.dashboard {
+  display: flex;
+  gap: 30px;
+}
+
+.feed-section {
+  flex: 2;
+  background: white;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+}
+
+.priority-section {
+  flex: 1;
+  background: white;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+  border: 1px solid #ffeaa7;
+  background-color: #fffdf5;
+}
+
+.notification-card {
+  border: 1px solid #e0e0e0;
+  padding: 15px;
+  margin-bottom: 15px;
+  border-radius: 6px;
+  transition: all 0.2s;
+}
+
+.notification-card.unread {
+  border-left: 4px solid #0984e3;
+  background-color: #f1f8ff;
+}
+
+.notification-card.Placement { border-left-color: #d63031; }
+.notification-card.Result { border-left-color: #f39c12; }
+.notification-card.Event { border-left-color: #00b894; }
+
+.priority-card {
+  padding: 12px;
+  border-bottom: 1px solid #eee;
+}
+
+.priority-card:last-child {
+  border-bottom: none;
+}
+
+.type-badge {
+  display: inline-block;
+  padding: 3px 8px;
+  border-radius: 12px;
+  font-size: 0.75rem;
+  font-weight: bold;
+  text-transform: uppercase;
+  margin-bottom: 8px;
+}
+
+.type-Placement { background: #ffeaa7; color: #d63031; }
+.type-Result { background: #ffe4c4; color: #e67e22; }
+.type-Event { background: #e0f7fa; color: #00acc1; }
+
+button {
+  background: #0984e3;
+  color: white;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 4px;
+  cursor: pointer;
+  margin-right: 10px;
+  font-size: 0.85rem;
+}
+
+button:hover {
+  background: #74b9ff;
+}
